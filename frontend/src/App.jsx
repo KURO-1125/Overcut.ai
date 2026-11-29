@@ -455,7 +455,10 @@ export default function App() {
 
       {/* View Router */}
       {currentView === 'home' && (
-        <HomePage onNavigate={navigate} />
+        <HomePage
+          onNavigate={navigate}
+          onLaunchWorkspace={() => { setMode('motorsport'); navigate('f1-workspace') }}
+        />
       )}
 
       {currentView === 'f1-landing' && (

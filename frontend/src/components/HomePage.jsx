@@ -491,7 +491,7 @@ function BatteryCellSVG() {
 }
 
 // ── Main HomePage ─────────────────────────────────────────────────
-export default function HomePage({ onNavigate }) {
+export default function HomePage({ onNavigate, onLaunchWorkspace }) {
   const containerRef = useRef(null)
   const modesRef     = useRef(null)
   const bentoRef     = useRef(null)
@@ -655,7 +655,7 @@ export default function HomePage({ onNavigate }) {
               </button>
               <button
                 type="button"
-                onClick={() => onNavigate('workspace')}
+                onClick={onLaunchWorkspace}
                 className="btn-ghost flex items-center gap-2"
               >
                 <span>Launch Workspace</span>
